@@ -12,6 +12,6 @@ def main():
                 print(f"{number} {items.upper()}")
             break
 
-    print("Hello world")
+    print("Hello world and shoppers")
         
 main()
