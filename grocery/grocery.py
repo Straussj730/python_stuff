@@ -11,5 +11,7 @@ def main():
             for items, number in grocery_list.items():
                 print(f"{number} {items.upper()}")
             break
+
+    print("Hello world")
         
 main()
